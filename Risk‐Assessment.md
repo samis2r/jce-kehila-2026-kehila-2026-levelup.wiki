@@ -1,6 +1,6 @@
 ## Risk Table
 
-| #  | Description / Impact                                   | Prob (%) | Impact (L, M, H, VH) | Risk Code | Mitigation Plan / Contingency Plan                                | Status (to be checked periodically) |
+| #  | Description / Impact                                  | Prob (%) | Impact (L, M, H, VH) | Risk Code | Mitigation Plan / Contingency Plan                                | Status (to be checked periodically) |
 |----|------------------------------------------------------|----------|----------------------|-----------|----------------------------------------------------------------|------------------------------------|
 
 ## Monitoring & Review
