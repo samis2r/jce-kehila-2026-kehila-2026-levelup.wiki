@@ -25,5 +25,3 @@ Just Started
 4. Review potential risks in [[Use Case Documentation]]
 5. Download [<Link to Developer Guide>]
 
-## Contact
-For any questions or concerns, please open an issue in the GitHub repository.
