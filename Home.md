@@ -19,13 +19,10 @@ Welcome to the kehila-2026-levelup wiki!
 
 ### Team Members
 - **Ibrahim Al Hroub**  
-  Role: Team Member  
 
 - **Qais Hijazi**  
-  Role: Team Member  
 
 - **Ahmad Abu Gharbieh**  
-  Role: Team Member  
 
 ## Project Status
 Just Started
