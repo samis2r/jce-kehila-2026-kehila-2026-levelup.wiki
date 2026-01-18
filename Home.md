@@ -11,7 +11,7 @@ Welcome to the kehila-2026-levelup wiki!
 * [[Test Plan]]
 
 ## Team members
-Team lead : Munir Atallah
+Team lead : Munir Atallah 
 
 Team members : Ahmad Abu Gharbieh 
 
