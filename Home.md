@@ -10,6 +10,12 @@ Welcome to the kehila-2026-levelup wiki!
 * [[Use Case Documentation]]
 * [[Test Plan]]
 
+## Team members
+Team lead : Munir Atallah
+Team members : Ahmad Abu Gharbieh 
+               Qais Hijazi
+               Ibrahim Al Hroub
+
 ## Project Status
 Just Started
 
