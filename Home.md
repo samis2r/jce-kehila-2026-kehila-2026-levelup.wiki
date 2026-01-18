@@ -11,14 +11,21 @@ Welcome to the kehila-2026-levelup wiki!
 * [[Test Plan]]
 
 ## Team members
-Team lead : Munir Atallah 
 
-Team members : Ahmad Abu Gharbieh 
+### Team Lead
+- **Munir Atallah**  
+  Email: muniratallah03@gmail.com  
+  GitHub: munirAtallah
 
-               Qais Hijazi
+### Team Members
+- **Ibrahim Al Hroub**  
+  Role: Team Member  
 
-               Ibrahim Al Hroub
+- **Qais Hijazi**  
+  Role: Team Member  
 
+- **Ahmad Abu Gharbieh**  
+  Role: Team Member  
 
 ## Project Status
 Just Started
