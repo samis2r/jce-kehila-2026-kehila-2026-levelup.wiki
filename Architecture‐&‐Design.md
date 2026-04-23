@@ -12,6 +12,8 @@ The database (Firebase) serves as the central repository, ensuring real-time syn
 <img width="1024" height="497" alt="DB" src="https://github.com/user-attachments/assets/0c8d516b-9bb2-4cb7-a509-7cd8ff8f3402" />
 
 
+
+
 Presentation Layer
 The Presentation Layer is built using Flutter, ensuring a responsive cross-platform experience. It manages all user interactions, displays specialized dashboards based on the user's role, captures inputs (like rich text or plain text), and shows real-time feedback and notifications.
 
