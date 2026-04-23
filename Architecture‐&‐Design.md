@@ -1,12 +1,15 @@
-System overview:
-The "LevelUp" system consists of three main components: Admin Interface, Instructor Interface, and Student Interface, all connected to a centralized Cloud NoSQL Database.
+# Architecture
 
-The Admin manages the educational hierarchy, staff accounts, and the central curriculum using a rich-text editor.
+## System Overview
+The **"LevelUp"** system consists of three main components: Admin Interface, Instructor Interface, and Student Interface, all connected to a centralized Cloud NoSQL Database.
 
-The Instructors manage their respective groups, add students (generating custom sequential IDs), track activity, and evaluate assignments.
+* **The Admin:** Manages the educational hierarchy, staff accounts, and the central curriculum using a rich-text editor.
+* **The Instructors:** Manage their respective groups, add students (generating custom sequential IDs), track activity, and evaluate assignments.
+* **The Students:** Access their specific level's materials, receive notifications, and submit plain-text answers.
 
-The Students access their specific level's materials, receive notifications, and submit plain-text answers.
 The database (Firebase) serves as the central repository, ensuring real-time synchronization, secure authentication, and optimized data retrieval through embedded documents and advanced search tags.
+
+---
 
 
 <img width="1024" height="497" alt="DB" src="https://github.com/user-attachments/assets/0c8d516b-9bb2-4cb7-a509-7cd8ff8f3402" />
@@ -14,42 +17,35 @@ The database (Firebase) serves as the central repository, ensuring real-time syn
 
 
 
-Presentation Layer
-The Presentation Layer is built using Flutter, ensuring a responsive cross-platform experience. It manages all user interactions, displays specialized dashboards based on the user's role, captures inputs (like rich text or plain text), and shows real-time feedback and notifications.
+## Presentation Layer
+The Presentation Layer is built using **Flutter**, ensuring a responsive cross-platform experience. It manages all user interactions, displays specialized dashboards based on the user's role, captures inputs (like rich text or plain text), and shows real-time feedback and notifications.
 
-Key Components:
+### Key Components:
+* **Admin Dashboard:** Interfaces for managing users (Staff sequential IDs 1-1000), structuring the curriculum, and viewing global audit logs.
+* **Instructor Dashboard:** Interfaces for group management, generating student credentials (IDs 1001+, PINs), local searching within groups, and a split-screen view for assignment evaluation.
+* **Student Dashboard:** Interfaces for consuming formatted learning materials (`Delta JSON` rendering), executing assignments, and viewing feedback.
+* **Rich Text Editor (UI):** A specialized component handling complex text formatting and image insertions for Admins and Instructors.
 
-Admin Dashboard: Interfaces for managing users (Staff sequential IDs 1-1000), structuring the curriculum, and viewing global audit logs.
+---
 
-Instructor Dashboard: Interfaces for group management, generating student credentials (IDs 1001+, PINs), local searching within groups, and a split-screen view for assignment evaluation.
-
-Student Dashboard: Interfaces for consuming formatted learning materials (Delta JSON rendering), executing assignments, and viewing feedback.
-
-Rich Text Editor (UI): A specialized component handling complex text formatting and image insertions for Admins and Instructors.
-
-Logic Layer (Middleware)
+## Logic Layer (Middleware)
 The Logic Layer acts as the bridge between the Presentation and Data layers. It processes business rules, handles API calls to Firebase services, and ensures data is formatted correctly before storage or display.
 
-Key Components:
+### Key Components:
+* **User Authentication System:** Integrates with Firebase Auth to securely manage Admin/Instructor logins (Email/Password) and custom local login logic for Students (Username/PIN).
+* **Search Engine Logic:** Manages dual-search operations: "Cloud Search" using `searchTags` for curriculum, and "Local Search" using embedded arrays for fast student lookups.
+* **Data Parsers (Delta JSON):** Converts rich-text inputs into structured JSON operations for lightweight database storage and reconstructs them upon retrieval.
+* **Notification Manager:** Handles the pushing of alerts to students when new materials or assignments are published.
 
-User Authentication System: Integrates with Firebase Auth to securely manage Admin/Instructor logins (Email/Password) and custom local login logic for Students (Username/PIN).
+---
 
-Search Engine Logic: Manages dual-search operations: "Cloud Search" using searchTags for curriculum, and "Local Search" using embedded arrays for fast student lookups.
-
-Data Parsers (Delta JSON): Converts rich-text inputs into structured JSON operations for lightweight database storage and reconstructs them upon retrieval.
-
-Notification Manager: Handles the pushing of alerts to students when new materials or assignments are published.
-
-Data Layer
+## Data Layer
 The Data Layer stores and retrieves all system data securely. It uses a NoSQL document-based structure to ensure high scalability and fast read operations, alongside a dedicated storage bucket for media files.
 
-Key Components:
-
-Cloud Firestore (NoSQL): The core database containing strictly architected collections: USERS, GROUPS (with embedded student data), CURRICULUM, ASSIGNMENTS, SUBMISSIONS, and AUDIT_LOGS.
-
-Firebase Storage: A dedicated bucket for storing media (e.g., images uploaded via the Rich Text Editor), keeping the main database lightweight by only storing image URLs.
-
-Auto-Counters: Hidden documents managing the sequential generation of userNumber for Staff and Students to prevent duplication.
+### Key Components:
+* **Cloud Firestore (NoSQL):** The core database containing strictly architected collections: `USERS`, `GROUPS` (with embedded student data), `CURRICULUM`, `ASSIGNMENTS`, `SUBMISSIONS`, and `AUDIT_LOGS`.
+* **Firebase Storage:** A dedicated bucket for storing media (e.g., images uploaded via the Rich Text Editor), keeping the main database lightweight by only storing image URLs.
+* **Auto-Counters:** Hidden documents managing the sequential generation of `userNumber` for Staff and Students to prevent duplication.
 
 
 <img width="1534" height="710" alt="WhatsApp Image 2026-04-23 at 11 31 54 PM" src="https://github.com/user-attachments/assets/8e6b18e7-a8c9-494c-a229-ba357fff7284" />
