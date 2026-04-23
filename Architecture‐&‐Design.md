@@ -49,7 +49,6 @@ Firebase Storage: A dedicated bucket for storing media (e.g., images uploaded vi
 
 Auto-Counters: Hidden documents managing the sequential generation of userNumber for Staff and Students to prevent duplication.
 
-<img width="1365" height="649" alt="DB2" src="https://github.com/user-attachments/assets/b292d3b6-df4c-49f9-9c6f-a2b9346e3aeb" />
 
 
 
