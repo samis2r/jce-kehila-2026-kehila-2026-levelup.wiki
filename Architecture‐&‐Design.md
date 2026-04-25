@@ -55,8 +55,7 @@ The Data Layer stores and retrieves all system data securely. It uses a NoSQL do
 * **Auto-Counters:** Hidden documents managing the sequential generation of IDs for Staff, Students, and Groups to prevent duplication.
 
 
-<img width="1302" height="675" alt="WhatsApp Image 2026-04-25 at 6 54 35 PM" src="https://github.com/user-attachments/assets/495f748e-10f1-44b3-b4ba-3763a8dc7ade" />
-
+<img width="1245" height="675" alt="image" src="https://github.com/user-attachments/assets/23a72534-d859-432e-bf67-371a87653f24" />
 
 
 
