@@ -12,6 +12,7 @@ The database (Firebase) serves as the central repository, ensuring real-time syn
 ---
 
 
+
 <img width="1024" height="497" alt="DB" src="https://github.com/user-attachments/assets/0c8d516b-9bb2-4cb7-a509-7cd8ff8f3402" />
 
 
@@ -43,12 +44,19 @@ The Logic Layer acts as the bridge between the Presentation and Data layers. It 
 The Data Layer stores and retrieves all system data securely. It uses a NoSQL document-based structure to ensure high scalability and fast read operations, alongside a dedicated storage bucket for media files.
 
 ### Key Components:
-* **Cloud Firestore (NoSQL):** The core database containing strictly architected collections: `USERS`, `GROUPS` (with embedded student data), `CURRICULUM`, `ASSIGNMENTS`, `SUBMISSIONS`, and `AUDIT_LOGS`.
+* **Cloud Firestore (NoSQL):** The core database containing strictly architected collections: 
+  * `USERS` (Includes operational data and staff contact info like `phoneNumber` and `address`).
+  * `GROUPS` (With embedded student data and a sequential `groupNumber`).
+  * `CURRICULUM` (Structured using `Delta JSON` for rich content).
+  * `ASSIGNMENTS` (Tracks exact creation time `createdAt` and deadlines).
+  * `SUBMISSIONS` (Tracks exact submission timestamps `submittedAt`).
+  * `AUDIT_LOGS` (System-wide action tracking).
 * **Firebase Storage:** A dedicated bucket for storing media (e.g., images uploaded via the Rich Text Editor), keeping the main database lightweight by only storing image URLs.
-* **Auto-Counters:** Hidden documents managing the sequential generation of `userNumber` for Staff and Students to prevent duplication.
+* **Auto-Counters:** Hidden documents managing the sequential generation of IDs for Staff, Students, and Groups to prevent duplication.
 
 
-<img width="1534" height="710" alt="WhatsApp Image 2026-04-23 at 11 31 54 PM" src="https://github.com/user-attachments/assets/8e6b18e7-a8c9-494c-a229-ba357fff7284" />
+<img width="1302" height="675" alt="WhatsApp Image 2026-04-25 at 6 54 35 PM" src="https://github.com/user-attachments/assets/495f748e-10f1-44b3-b4ba-3763a8dc7ade" />
+
 
 
 
