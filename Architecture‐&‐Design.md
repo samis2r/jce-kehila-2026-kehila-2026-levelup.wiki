@@ -12,9 +12,7 @@ The database (Firebase) serves as the central repository, ensuring real-time syn
 ---
 
 
-
-<img width="1024" height="497" alt="DB" src="https://github.com/user-attachments/assets/0c8d516b-9bb2-4cb7-a509-7cd8ff8f3402" />
-
+<img width="871" height="1024" alt="WhatsApp Image 2026-04-26 at 3 18 47 PM" src="https://github.com/user-attachments/assets/3b754d8b-2ef5-44ff-8387-b277737a3c40" />
 
 
 
@@ -55,7 +53,7 @@ The Data Layer stores and retrieves all system data securely. It uses a NoSQL do
 * **Auto-Counters:** Hidden documents managing the sequential generation of IDs for Staff, Students, and Groups to prevent duplication.
 
 
-<img width="1245" height="675" alt="image" src="https://github.com/user-attachments/assets/23a72534-d859-432e-bf67-371a87653f24" />
+<img width="1253" height="711" alt="WhatsApp Image 2026-04-26 at 3 30 14 PM" src="https://github.com/user-attachments/assets/c3b58188-563f-4cf1-8a79-b0e3e62a287b" />
 
 
 
