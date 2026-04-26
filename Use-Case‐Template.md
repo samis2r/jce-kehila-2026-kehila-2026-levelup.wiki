@@ -5,7 +5,7 @@
 ## 1. Manage Central Curriculum
 **Use Case ID:** `UC-ADM-01`  
 **Use Case Name:** Manage Central Curriculum  
-**Primary Actor:** Admin (المدير الأكاديمي)  
+**Primary Actor:** Admin 
 
 **Pre-conditions:**
 * Admin is securely logged in via Firebase Auth.
@@ -26,7 +26,7 @@
 ## 2. Manage Groups & Roster
 **Use Case ID:** `UC-INST-01`  
 **Use Case Name:** Manage Groups & Roster  
-**Primary Actor:** Instructor (المدرب)  
+**Primary Actor:** Instructor   
 
 **Pre-conditions:**
 * Instructor is logged in and possesses the authority to teach specific levels.
@@ -50,7 +50,7 @@
 ## 3. Manage Visibility & Assignments
 **Use Case ID:** `UC-INST-02`  
 **Use Case Name:** Manage Visibility & Assignments  
-**Primary Actor:** Instructor (المدرب)  
+**Primary Actor:** Instructor  
 
 **Pre-conditions:**
 * An active Group exists, and the Admin has published the Central Curriculum.
@@ -71,7 +71,7 @@
 ## 4. Perform Assignments
 **Use Case ID:** `UC-STD-01`  
 **Use Case Name:** Perform Assignments  
-**Primary Actor:** Student (الطالب)  
+**Primary Actor:** Student  
 
 **Pre-conditions:**
 * Student is securely logged in using `username` and `pinCode`.
@@ -95,7 +95,7 @@
 ## 5. Evaluate Submissions
 **Use Case ID:** `UC-INST-03`  
 **Use Case Name:** Evaluate Submissions  
-**Primary Actor:** Instructor (المدرب)  
+**Primary Actor:** Instructor  
 
 **Pre-conditions:**
 * Students have submitted answers for an active assignment.
